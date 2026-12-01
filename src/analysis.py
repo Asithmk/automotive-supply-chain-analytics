@@ -7,17 +7,27 @@ import pandas as pd
 DB_PATH = Path("data/supply_chain.db")
 
 
+
 def create_database():
-    DB_PATH.parent.mkdir(exist_ok=True)
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 
     orders = pd.read_csv("data/orders.csv")
     inventory = pd.read_csv("data/inventory.csv")
 
     with sqlite3.connect(DB_PATH) as connection:
-        orders.to_sql("orders", connection, if_exists="replace", index=False)
-        inventory.to_sql("inventory", connection, if_exists="replace", index=False)
+        # Remove existing tables before rebuilding them
+        connection.execute("DROP TABLE IF EXISTS orders")
+        connection.execute("DROP TABLE IF EXISTS inventory")
+
+        orders.to_sql(
+            "orders", connection, if_exists="fail", index=False
+        )
+        inventory.to_sql(
+            "inventory", connection, if_exists="fail", index=False
+        )
 
     print("SQL database created successfully!")
+
 
 
 def get_kpis():
