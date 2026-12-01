@@ -3,6 +3,12 @@
 
 An interactive portfolio project demonstrating how Python, Pandas, SQL and Streamlit can be used to analyse fictional automotive supply-chain operations.
 
+## 🚀 Live Demo
+
+**[Open the Automotive Supply Chain Analytics Dashboard](https://asithmk-automotive-supply-chain-analytics-app-xrlxvb.streamlit.app/)**
+
+Explore interactive supplier performance analytics, delivery KPIs, inventory monitoring, and business insights.
+
 ## Dashboard Preview
 
 ![Automotive Supply Chain Analytics Dashboard](screenshots/dashboard.png)
