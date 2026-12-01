@@ -1,0 +1,7 @@
+product,stock_quantity,reorder_level,unit_cost_eur,inventory_value_eur,reorder_required
+Brake Systems,2401,559,406.24,975382.24,False
+Engine Components,3964,1042,185.14,733894.96,False
+Electronic Sensors,4884,738,487.25,2379729.0,False
+Battery Modules,920,753,331.86,305311.2,False
+Transmission Parts,2283,1046,409.98,935984.34,False
+Steering Systems,558,1282,498.23,278012.34,True
